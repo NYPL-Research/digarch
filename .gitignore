@@ -10,7 +10,6 @@ _config.yml
 .ruby-gemset
 .ruby-version
 *.gem
-Gemfile.lock
 
 # Mac/Windows System Files
 .DS_Store
@@ -18,5 +17,3 @@ Gemfile.lock
 Icon
 
 Thumbs.db
-_config.yaml
-_config.yml
